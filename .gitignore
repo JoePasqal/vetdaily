@@ -1,0 +1,15 @@
+# venv
+.venv/
+env/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+
+# Локальные данные бота
+data.json
